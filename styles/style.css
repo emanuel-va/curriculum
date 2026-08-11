@@ -1,31 +1,40 @@
 /* style.css */
 
 :root {
-    /* dimensions */
     --w: 210mm;
     --h: 297mm;
     --p: 15mm;
     --br: 7mm;
     --g: 3mm;
     --fs: 18pt;
-
-    /* border colors */
+}
+.light {
+    --bc0: #448;
+    --bc1: #aaa;
+    --bc2: #bbb;
+    --bc3: #ccc;
+    --bg0: #333;
+    --bg1: #fff;
+    --bg2: #4482;
+    --bg3: #aaa2;
+    --ibg: #fff;
+    --ibc: #888;
+    --fg0: #222;
+    --fg1: #333;
+    --fg2: #888;
+    --fg3: #00e;
+}
+.dark {
     --bc0: #484868;
     --bc1: #666;
     --bc2: #555;
     --bc3: #444;
-
-    /* background colors */
     --bg0: #333;
     --bg1: #222;
     --bg2: #48486822;
     --bg3: #6662;
-
-    /* image colors */
     --ibg: #2a2a2a;
     --ibc: #888;
-
-    /* foreground colors */
     --fg0: #ddd;
     --fg1: #bbb;
     --fg2: #888;
@@ -52,7 +61,7 @@ body {
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: calc(var(--g) * 3)
 }
 h1, h2, h3, p, ul, li {
     margin: 0;
@@ -191,8 +200,9 @@ img {
     grid-template-columns: repeat(3, 1fr);
 }
 
-/* languages */
-.languages li {
+/* languages & licenses */
+.languages li,
+.licenses li {
     width: fit-content;
     background-color: var(--bg3);
     border: 1px solid var(--bc2);

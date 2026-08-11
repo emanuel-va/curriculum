@@ -14,6 +14,11 @@ Responsive Curriculum Vitae built with HTML & CSS, available in both light & dar
 - [light cv](documents/developer/light.pdf)
 - [dark cv](documents/developer/dark.pdf)
 
+### Aeronautical Fireman
+
+- [light cv](documents/aeronautical-fireman/light.pdf)
+- [dark cv](documents/aeronautical-fireman/dark.pdf)
+
 ## Preview
 
 ![light theme](assets/img/mockups/light.png)
@@ -56,20 +61,23 @@ Responsive Curriculum Vitae built with HTML & CSS, available in both light & dar
 │   ├── aeronautical-engineer
 │   │   ├── dark.pdf
 │   │   └── light.pdf
+│   ├── aeronautical-fireman
+│   │   ├── dark.pdf
+│   │   └── light.pdf
 │   └── developer
 │       ├── dark.pdf
 │       └── light.pdf
 ├── html
 │   ├── aeronautical-engineer.html
+│   ├── aeronautical-fireman.html
 │   └── developer.html
 ├── styles
-│   ├── dark.css
 │   ├── fonts.css
-│   └── light.css
+│   └── style.css
 ├── LICENSE
 └── README.md
 
-11 directories, 18 files
+12 directories, 20 files
 ```
 
 ## Author
