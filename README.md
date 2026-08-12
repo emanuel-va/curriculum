@@ -19,6 +19,11 @@ Responsive Curriculum Vitae built with HTML & CSS, available in both light & dar
 - [light cv](documents/aeronautical-fireman/light.pdf)
 - [dark cv](documents/aeronautical-fireman/dark.pdf)
 
+### Data Analyst
+
+- [light cv](documents/data-analyst/light.pdf)
+- [dark cv](documents/data-analyst/dark.pdf)
+
 ## Preview
 
 ![light theme](assets/img/mockups/light.png)
