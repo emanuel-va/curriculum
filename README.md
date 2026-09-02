@@ -4,25 +4,8 @@ Responsive Curriculum Vitae built with HTML & CSS, available in both light & dar
 
 ## Documents
 
-### Aeronautical Engineer
-
-- [light cv](documents/aeronautical-engineer/light.pdf)
-- [dark cv](documents/aeronautical-engineer/dark.pdf)
-
-### Developer
-
-- [light cv](documents/developer/light.pdf)
-- [dark cv](documents/developer/dark.pdf)
-
-### Aeronautical Fireman
-
-- [light cv](documents/aeronautical-fireman/light.pdf)
-- [dark cv](documents/aeronautical-fireman/dark.pdf)
-
-### Data Analyst
-
-- [light cv](documents/data-analyst/light.pdf)
-- [dark cv](documents/data-analyst/dark.pdf)
+- [light](documents/aeronautical-engineer/light.pdf)
+- [dark](documents/aeronautical-engineer/dark.pdf)
 
 ## Preview
 
@@ -61,28 +44,36 @@ Responsive Curriculum Vitae built with HTML & CSS, available in both light & dar
 │       │   ├── dark.png
 │       │   └── light.png
 │       └── profile
+│           ├── daniela.png
 │           └── emanuel.png
 ├── documents
-│   ├── aeronautical-engineer
-│   │   ├── dark.pdf
+│   ├── daniela
 │   │   └── light.pdf
-│   ├── aeronautical-fireman
-│   │   ├── dark.pdf
-│   │   └── light.pdf
-│   └── developer
-│       ├── dark.pdf
-│       └── light.pdf
+│   └── emanuel
+│       ├── aeronautical-engineer
+│       │   ├── dark.pdf
+│       │   └── light.pdf
+│       ├── data-analyst
+│       │   ├── dark.pdf
+│       │   └── light.pdf
+│       └── developer
+│           ├── dark.pdf
+│           └── light.pdf
 ├── html
-│   ├── aeronautical-engineer.html
-│   ├── aeronautical-fireman.html
-│   └── developer.html
+│   ├── daniela
+│   │   └── communicator.html
+│   └── emanuel
+│       ├── aeronautical-engineer.html
+│       ├── data-analyst.html
+│       └── developer.html
 ├── styles
-│   ├── fonts.css
-│   └── style.css
+│   ├── daniela.css
+│   ├── emanuel.css
+│   └── fonts.css
 ├── LICENSE
 └── README.md
 
-12 directories, 20 files
+16 directories, 24 files
 ```
 
 ## Author
