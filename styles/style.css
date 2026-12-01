@@ -1,26 +1,44 @@
 /* style.css */
 
 :root {
-    /* dimensions */
     --w: 210mm;
     --h: 297mm;
     --p: 15mm;
     --br: 7mm;
     --g: 3mm;
     --fs: 18pt;
-
-    /* colors */
+}
+.light {
+    --bc0: #448;
+    --bc1: #aaa;
+    --bc2: #bbb;
+    --bc3: #ccc;
     --bg0: #333;
     --bg1: #fff;
-    --bg2: #80c2;
+    --bg2: #4482;
     --bg3: #aaa2;
     --ibg: #fff;
     --ibc: #888;
-    --hfg: #410;
     --fg0: #222;
     --fg1: #333;
     --fg2: #888;
-    --fg3: #80c;
+    --fg3: #00e;
+}
+.dark {
+    --bc0: #484868;
+    --bc1: #666;
+    --bc2: #555;
+    --bc3: #444;
+    --bg0: #333;
+    --bg1: #222;
+    --bg2: #48486822;
+    --bg3: #6662;
+    --ibg: #2a2a2a;
+    --ibc: #888;
+    --fg0: #ddd;
+    --fg1: #bbb;
+    --fg2: #888;
+    --fg3: #88f;
 }
 
 /* body and layout */
@@ -43,8 +61,8 @@ body {
     height: 100%;
     display: flex;
     flex-direction: column;
-    /* justify-content: space-between; */
-    gap: calc(var(--g) * 3);
+    justify-content: space-between;
+    /* gap: calc(var(--g) * 3) */
 }
 h1, h2, h3, p, ul, li {
     margin: 0;
@@ -60,15 +78,15 @@ a {
 h1 {
     font-size: var(--fs);
 }
-h2, h3 {
-    font-size: calc(var(--fs) * .6);
+h2 {
+    font-size: calc(var(--fs) * .55);
+}
+h3 {
+    font-size: calc(var(--fs) * .45);
 }
 p, li {
-    font-size: calc(var(--fs) * .5);
+    font-size: calc(var(--fs) * .35);
     color: var(--fg1);
-}
-header li {
-    color: var(--hfg);
 }
 span {
     color: var(--fg2);
@@ -82,7 +100,8 @@ span {
     gap: var(--g);
     padding: var(--g);
     border-radius: var(--br);
-    color: var(--hfg);
+    border: 1px solid var(--bc0);
+    color: var(--fg0);
 }
 .header__item {
     display: flex;
@@ -93,22 +112,25 @@ span {
     justify-content: center;
     align-items: center;
     background-color: transparent;
+    border: none;
 }
 img {
     height: 35mm;
     background-color: var(--ibg);
+    border: 1px solid var(--bc0);
     border-radius: 50%;
 }
 
 /* sections */
 .section {
     background-color: var(--bg3);
+    border: 1px solid var(--bc1);
     border-radius: var(--br);
     padding: var(--g);
     display: flex;
     flex-direction: column;
     gap: var(--g);
-    text-align: start;
+    text-align: justify;
 }
 
 /* experience */
@@ -117,6 +139,7 @@ img {
     flex-direction: column;
     gap: var(--g);
     background-color: var(--bg3);
+    border: 1px solid var(--bc2);
     padding: calc(var(--g) / 2) var(--g);
     border-radius: calc(var(--br) - var(--g));
 }
@@ -127,6 +150,7 @@ img {
 }
 .experience__list li {
     background-color: var(--bg3);
+    border: 1px solid var(--bc3);
     padding: calc(var(--g) / 2) var(--g);
     border-radius: calc(var(--br) - (var(--g) * 2));
 }
@@ -137,6 +161,7 @@ img {
 /* education */
 .formation__item {
     background-color: var(--bg3);
+    border: 1px solid var(--bc2);
     padding: calc(var(--g) / 2) var(--g);
     border-radius: calc(var(--br) - var(--g));
 }
@@ -152,9 +177,9 @@ img {
     flex-direction: column;
     gap: var(--g);
     background-color: var(--bg3);
+    border: 1px solid var(--bc2);
     padding: calc(var(--g) / 2) var(--g);
     border-radius: calc(var(--br) - var(--g));
-    text-align: start;
 }
 .skills__item ul {
     display: flex;
@@ -164,23 +189,23 @@ img {
 .skills__item li {
     background-color: var(--bg3);
     width: fit-content;
+    border: 1px solid var(--bc3);
     border-radius: calc(var(--br) - (var(--g) * 2));
     padding: calc(var(--g) / 2) var(--g);
 }
-.skills__item ul {
+.skills__item :is(li:nth-child(7), li:nth-child(8), li:last-child) {
     margin-bottom: calc(var(--g) / 2);
 }
-.skills__item:last-child ul {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    grid-auto-flow: column;
-}
 
-/* languages & licenses */
+/* languages */
+.languages {
+    display: flex;
+    gap: calc(var(--g) / 2);
+}
 .languages li {
     width: fit-content;
     background-color: var(--bg3);
+    border: 1px solid var(--bc2);
     padding: calc(var(--g) / 2) var(--g);
     border-radius: calc(var(--br) - var(--g));
 }
